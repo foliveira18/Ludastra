@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DOTS - Desktop Strategy Game</title>
+  <meta name="description" content="DOTS is a compact abstract strategy game for macOS and Windows. Play against a trained AI opponent across multiple board sizes and difficulty levels.">
+  <link rel="icon" href="assets/icons/DOTS.png">
+  <style>
+    :root {
+      --green: #7bb661;
+      --brown: #653421;
+      --ink: #202020;
+      --muted: #616161;
+      --line: #dedede;
+      --paper: #f7f7f4;
+      --white: #ffffff;
+      --warning: #f4f0df;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.5;
+    }
+
+    a {
+      color: var(--brown);
+    }
+
+    header {
+      background: #2f342d;
+      color: var(--white);
+      padding: 42px 22px 36px;
+    }
+
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
+      gap: 34px;
+      align-items: center;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .brand img {
+      width: 58px;
+      height: 58px;
+      border-radius: 8px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 58px;
+      letter-spacing: 0;
+      line-height: 1;
+    }
+
+    .tagline {
+      margin: 18px 0 0;
+      font-size: 22px;
+      color: #eef3ea;
+      max-width: 680px;
+    }
+
+    .hero-shot {
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.18);
+      box-shadow: 0 18px 42px rgba(0,0,0,0.35);
+      background: #111;
+    }
+
+    main {
+      padding: 34px 22px 54px;
+    }
+
+    section {
+      margin: 0 auto 34px;
+      max-width: 1080px;
+    }
+
+    h2 {
+      font-size: 28px;
+      margin: 0 0 14px;
+    }
+
+    .downloads {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 22px;
+    }
+
+    .button {
+      display: inline-block;
+      margin: 12px 0;
+      padding: 11px 14px;
+      background: var(--green);
+      color: var(--white);
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+      overflow-wrap: anywhere;
+    }
+
+    .checksum {
+      padding: 10px;
+      background: #f1f1ed;
+      border-radius: 6px;
+      color: #333;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 420px;
+      object-fit: contain;
+      object-position: center;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: #7bb661;
+    }
+
+    details.verify {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+
+    details.verify summary {
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .note {
+      background: var(--warning);
+      border: 1px solid #ddd2a7;
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+
+    ul {
+      padding-left: 22px;
+      margin: 8px 0 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 22px;
+      color: var(--muted);
+      background: var(--white);
+    }
+
+    @media (max-width: 760px) {
+      .hero,
+      .downloads,
+      .grid,
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 44px;
+      }
+
+      .tagline {
+        font-size: 19px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <div>
+        <div class="brand">
+          <img src="assets/icons/DOTS.png" alt="DOTS app icon">
+          <h1>DOTS</h1>
+        </div>
+        <p class="tagline">A desktop abstract strategy game where you move pieces across a shaped board, protect your stars, and challenge a trained AI opponent.</p>
+      </div>
+      <img class="hero-shot" src="assets/screenshots/board-large.png" alt="DOTS game board screenshot">
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Download DOTS v1.1.0</h2>
+      <div class="downloads">
+        <article class="card">
+          <h3>macOS</h3>
+          <p>For Apple desktop/laptop users. The app is currently unsigned/not notarized, so macOS may show a Gatekeeper warning.</p>
+          <a class="button" href="https://github.com/foliveira18/DOTS/releases/download/v1.1.0/DOTS-v1.1.0-macos.zip">Download for macOS</a>
+        </article>
+
+        <article class="card">
+          <h3>Windows x64</h3>
+          <p>Download the ZIP, fully extract it, then run <code>DOTS.exe</code> inside the extracted <code>DOTS</code> folder. The app is currently unsigned, so Windows SmartScreen may warn you.</p>
+          <a class="button" href="https://github.com/foliveira18/DOTS/releases/download/v1.1.0/DOTS-v1.1.0-windows-x64.zip">Download for Windows</a>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>What It Is</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Strategy</h3>
+          <p>DOTS is built around board position, forward movement, protected stars, and timing.</p>
+        </article>
+        <article class="card">
+          <h3>AI Opponent</h3>
+          <p>Play against a trained built-in AI with selectable difficulty levels.</p>
+        </article>
+        <article class="card">
+          <h3>Multiple Boards</h3>
+          <p>Choose from several board sizes and learn the rules in the in-game tutorial.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Screenshots</h2>
+      <div class="gallery">
+        <img src="assets/screenshots/board-medium.png" alt="DOTS medium board screenshot">
+        <img src="assets/screenshots/board-large.png" alt="DOTS large board screenshot">
+      </div>
+    </section>
+
+    <section>
+      <h2>Install Notes</h2>
+      <div class="card">
+        <p><strong>macOS:</strong> unzip the download and open <code>DOTS.app</code>. Because this build is not notarized, macOS may require you to approve the app in Privacy &amp; Security settings.</p>
+        <p><strong>Windows:</strong> fully extract the ZIP before running. Do not run <code>DOTS.exe</code> from inside the ZIP preview.</p>
+        <p><strong>Uninstall:</strong> delete the extracted app folder. DOTS stores only local app settings/achievement data on your computer.</p>
+      </div>
+    </section>
+
+    <section>
+      <details class="verify">
+        <summary>Verify downloads with SHA-256 checksums</summary>
+        <p><strong>macOS:</strong><br><code>1de39b03a4eb5eba6912b01d4ea2a0ea3d0c640199ca1f07eaad8d70b6f4c4ee</code></p>
+        <p><strong>Windows x64:</strong><br><code>1d42a732478f00bf50751d1bad8aa700ef13d7a8a256aed3d28</code></p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Privacy And Licensing</h2>
+      <div class="note">
+        <p>DOTS is proprietary software. The public download contains compiled application files only. The private source code is not included and is not open source.</p>
+        <p>Third-party software components remain subject to their own license terms. See <a href="THIRD-PARTY-NOTICES.txt">third-party notices</a>, <a href="COPYRIGHT.txt">copyright notice</a>, and <a href="EULA.txt">EULA</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Copyright © 2026 Fernando de Oliveira. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>

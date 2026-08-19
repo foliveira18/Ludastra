@@ -1,0 +1,5 @@
+Copyright © 2026 Fernando de Oliveira. All rights reserved.
+
+DOTS is proprietary software. The compiled application may be used only under the accompanying End User License Agreement.
+
+This notice applies to Fernando de Oliveira's original DOTS game code, artwork, branding, data, models, and other original materials included in the application. Third-party software components remain subject to their own license terms.
