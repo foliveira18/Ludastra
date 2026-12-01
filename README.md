@@ -16,7 +16,7 @@ Play directly in your browser. No installation or registration is required to st
 
 ## Watch and explore
 
-[Watch the promotional trailer on YouTube](https://youtu.be/6d4rqJm_Zg8) · [Visit the website](index.html)
+[Watch the promotional trailer on YouTube](https://youtu.be/UOSMmmQBIhY) · [Visit the website](index.html)
 
 ![Ludastra promotional poster](assets/brand/poster.jpg)
 
