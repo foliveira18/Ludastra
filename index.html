@@ -1,307 +1,38 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DOTS - Desktop Strategy Game</title>
-  <meta name="description" content="DOTS is a compact abstract strategy game for macOS and Windows. Play against a trained AI opponent across multiple board sizes and difficulty levels.">
-  <link rel="icon" href="assets/icons/DOTS.png">
-  <style>
-    :root {
-      --green: #7bb661;
-      --brown: #653421;
-      --ink: #202020;
-      --muted: #616161;
-      --line: #dedede;
-      --paper: #f7f7f4;
-      --white: #ffffff;
-      --warning: #f4f0df;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-      color: var(--ink);
-      background: var(--paper);
-      line-height: 1.5;
-    }
-
-    a {
-      color: var(--brown);
-    }
-
-    header {
-      background: #2f342d;
-      color: var(--white);
-      padding: 42px 22px 36px;
-    }
-
-    .wrap {
-      max-width: 1080px;
-      margin: 0 auto;
-    }
-
-    .hero {
-      display: grid;
-      grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
-      gap: 34px;
-      align-items: center;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      margin-bottom: 22px;
-    }
-
-    .brand img {
-      width: 58px;
-      height: 58px;
-      border-radius: 8px;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: 58px;
-      letter-spacing: 0;
-      line-height: 1;
-    }
-
-    .tagline {
-      margin: 18px 0 0;
-      font-size: 22px;
-      color: #eef3ea;
-      max-width: 680px;
-    }
-
-    .hero-shot {
-      width: 100%;
-      border-radius: 8px;
-      border: 1px solid rgba(255,255,255,0.18);
-      box-shadow: 0 18px 42px rgba(0,0,0,0.35);
-      background: #111;
-    }
-
-    main {
-      padding: 34px 22px 54px;
-    }
-
-    section {
-      margin: 0 auto 34px;
-      max-width: 1080px;
-    }
-
-    h2 {
-      font-size: 28px;
-      margin: 0 0 14px;
-    }
-
-    .downloads {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .card {
-      background: var(--white);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 18px;
-    }
-
-    .card h3 {
-      margin: 0 0 8px;
-      font-size: 22px;
-    }
-
-    .button {
-      display: inline-block;
-      margin: 12px 0;
-      padding: 11px 14px;
-      background: var(--green);
-      color: var(--white);
-      text-decoration: none;
-      border-radius: 6px;
-      font-weight: 700;
-    }
-
-    code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.92em;
-      overflow-wrap: anywhere;
-    }
-
-    .checksum {
-      padding: 10px;
-      background: #f1f1ed;
-      border-radius: 6px;
-      color: #333;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-    }
-
-    .gallery {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .gallery img {
-      width: 100%;
-      height: 420px;
-      object-fit: contain;
-      object-position: center;
-      border-radius: 8px;
-      border: 1px solid var(--line);
-      background: #7bb661;
-    }
-
-    details.verify {
-      background: var(--white);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 14px 16px;
-    }
-
-    details.verify summary {
-      cursor: pointer;
-      font-weight: 700;
-    }
-
-    .note {
-      background: var(--warning);
-      border: 1px solid #ddd2a7;
-      border-radius: 8px;
-      padding: 14px 16px;
-    }
-
-    ul {
-      padding-left: 22px;
-      margin: 8px 0 0;
-    }
-
-    footer {
-      border-top: 1px solid var(--line);
-      padding: 24px 22px;
-      color: var(--muted);
-      background: var(--white);
-    }
-
-    @media (max-width: 760px) {
-      .hero,
-      .downloads,
-      .grid,
-      .gallery {
-        grid-template-columns: 1fr;
-      }
-
-      h1 {
-        font-size: 44px;
-      }
-
-      .tagline {
-        font-size: 19px;
-      }
-    }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ludastra — Every Star Matters.</title>
+<meta name="description" content="Command your pieces, protect your stars and challenge a trained AI. Play Ludastra in your browser. No installation or registration required to start.">
+<meta name="theme-color" content="#142f25">
+<meta property="og:title" content="Ludastra — Every Star Matters.">
+<meta property="og:description" content="A board. A challenge. Your next move. Play an original abstract strategy game against a trained AI.">
+<meta property="og:type" content="website"><meta property="og:image" content="assets/brand/poster.jpg">
+<link rel="icon" href="assets/brand/favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header>
-    <div class="wrap hero">
-      <div>
-        <div class="brand">
-          <img src="assets/icons/DOTS.png" alt="DOTS app icon">
-          <h1>DOTS</h1>
-        </div>
-        <p class="tagline">A desktop abstract strategy game where you move pieces across a shaped board, protect your stars, and challenge a trained AI opponent.</p>
-      </div>
-      <img class="hero-shot" src="assets/screenshots/board-large.png" alt="DOTS game board screenshot">
-    </div>
-  </header>
-
-  <main>
-    <section>
-      <h2>Download DOTS v1.1.0</h2>
-      <div class="downloads">
-        <article class="card">
-          <h3>macOS</h3>
-          <p>For Apple desktop/laptop users. The app is currently unsigned/not notarized, so macOS may show a Gatekeeper warning.</p>
-          <a class="button" href="https://github.com/foliveira18/DOTS/releases/download/v1.1.0/DOTS-v1.1.0-macos.zip">Download for macOS</a>
-        </article>
-
-        <article class="card">
-          <h3>Windows x64</h3>
-          <p>Download the ZIP, fully extract it, then run <code>DOTS.exe</code> inside the extracted <code>DOTS</code> folder. The app is currently unsigned, so Windows SmartScreen may warn you.</p>
-          <a class="button" href="https://github.com/foliveira18/DOTS/releases/download/v1.1.0/DOTS-v1.1.0-windows-x64.zip">Download for Windows</a>
-        </article>
-      </div>
-    </section>
-
-    <section>
-      <h2>What It Is</h2>
-      <div class="grid">
-        <article class="card">
-          <h3>Strategy</h3>
-          <p>DOTS is built around board position, forward movement, protected stars, and timing.</p>
-        </article>
-        <article class="card">
-          <h3>AI Opponent</h3>
-          <p>Play against a trained built-in AI with selectable difficulty levels.</p>
-        </article>
-        <article class="card">
-          <h3>Multiple Boards</h3>
-          <p>Choose from several board sizes and learn the rules in the in-game tutorial.</p>
-        </article>
-      </div>
-    </section>
-
-    <section>
-      <h2>Screenshots</h2>
-      <div class="gallery">
-        <img src="assets/screenshots/board-medium.png" alt="DOTS medium board screenshot">
-        <img src="assets/screenshots/board-large.png" alt="DOTS large board screenshot">
-      </div>
-    </section>
-
-    <section>
-      <h2>Install Notes</h2>
-      <div class="card">
-        <p><strong>macOS:</strong> unzip the download and open <code>DOTS.app</code>. Because this build is not notarized, macOS may require you to approve the app in Privacy &amp; Security settings.</p>
-        <p><strong>Windows:</strong> fully extract the ZIP before running. Do not run <code>DOTS.exe</code> from inside the ZIP preview.</p>
-        <p><strong>Uninstall:</strong> delete the extracted app folder. DOTS stores only local app settings/achievement data on your computer.</p>
-      </div>
-    </section>
-
-    <section>
-      <details class="verify">
-        <summary>Verify downloads with SHA-256 checksums</summary>
-        <p><strong>macOS:</strong><br><code>1de39b03a4eb5eba6912b01d4ea2a0ea3d0c640199ca1f07eaad8d70b6f4c4ee</code></p>
-        <p><strong>Windows x64:</strong><br><code>1d42a732478f00bf50751d1bad8aa700ef13d7a8a256aed3d28</code></p>
-      </details>
-    </section>
-
-    <section>
-      <h2>Privacy And Licensing</h2>
-      <div class="note">
-        <p>DOTS is proprietary software. The public download contains compiled application files only. The private source code is not included and is not open source.</p>
-        <p>Third-party software components remain subject to their own license terms. See <a href="THIRD-PARTY-NOTICES.txt">third-party notices</a>, <a href="COPYRIGHT.txt">copyright notice</a>, and <a href="EULA.txt">EULA</a>.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      Copyright © 2026 Fernando de Oliveira. All rights reserved.
-    </div>
-  </footer>
-</body>
-</html>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><nav class="wrap nav" aria-label="Main navigation">
+<a class="brand" href="#top"><img src="assets/brand/logo.png" width="56" height="56" alt=""><span>LUDASTRA</span></a>
+<div class="navlinks"><a href="#watch">Watch</a><a href="#game">The game</a><a href="#gallery">Gallery</a><a class="navplay" href="https://foliveira18-ludastro.hf.space/">Play Ludastra</a></div>
+</nav>
+<div class="wrap hero"><div class="hero-copy"><p class="eyebrow">An original abstract strategy game</p><h1>LUDASTRA</h1><p class="tagline">Every Star Matters.</p><p class="lead">A board. A challenge.<br>Your next move.</p><p class="intro">Command your pieces, protect your stars and challenge a trained AI opponent.</p><div class="actions"><a class="button" href="https://foliveira18-ludastro.hf.space/">Play Ludastra</a><a class="text-link" href="#watch">Watch the trailer</a></div><p class="hint">In your browser · No installation · Start as a guest</p></div><div class="hero-art"><img src="assets/brand/logo.png" width="1254" height="1254" alt="Ludastra — Every Star Matters." fetchpriority="high"></div></div></header>
+<main id="main">
+<section class="wrap section" id="watch"><div class="section-heading"><div><p class="eyebrow">See the challenge unfold</p><h2>Your next move starts here.</h2></div><p>A real match against Ludastra AI.<br>54 seconds. Every star counts.</p></div>
+<figure class="trailer"><video controls playsinline preload="metadata" poster="assets/brand/poster.jpg" aria-label="Ludastra promotional trailer" aria-describedby="video-caption"><source src="assets/video/ludastra-promo.mp4" type="video/mp4">Your browser cannot play this video. <a href="assets/video/ludastra-promo.mp4">Download the MP4 trailer</a>.</video><figcaption id="video-caption">Edited gameplay captures from a genuine guest match, including its actual result. Captured before the Ludastra rename, so the recorded game interface still reads Ludastro. Music added for the promotion; it is not currently part of the game.</figcaption></figure><p class="small"><a href="assets/video/ludastra-promo.mp4">Download the trailer · MP4 · 1080p</a></p>
+</section>
+<section class="feature-section" id="game"><div class="wrap section"><p class="eyebrow">Simple moves. Tactical choices.</p><h2>Protect your stars.<br>Find your opening.</h2><div class="features"><article><span class="feature-title">Four board sizes</span><p>Explore 8×6, 10×8, 12×10 and 14×12 boards.</p></article><article><span class="feature-title">Five difficulty levels</span><p>Choose Starter, Easy, Medium, Hard or Expert.</p></article><article><span class="feature-title">A trained AI opponent</span><p>Advance, capture and adapt as the computer challenges your plans.</p></article></div><p class="note">Play as a guest, or create an account to track achievements and earn Ludastra Credits. Guest games do not affect credits.</p>
+<div class="rules"><h3>One move forward. Three ways to win.</h3><p>Select a piece, then choose a highlighted destination. Pieces move one square forward, straight or diagonally, and capture by landing on an opposing piece.</p><ul><li>Move a star to the opponent’s far edge.</li><li>Capture all of the opponent’s stars.</li><li>Leave your opponent without a legal move.</li></ul></div></div></section>
+<section class="wrap section" id="gallery"><div class="section-heading"><div><p class="eyebrow">Inside Ludastra</p><h2>The board, in play.</h2></div><p>Actual captures from before the rename.<br>Select an image to view it in full.</p></div><div class="gallery">
+<figure class="gallery-wide"><a href="assets/screenshots/01-board.png"><img src="assets/screenshots/01-board.webp" width="1156" height="808" alt="Opening 8 by 6 Heritage board in a guest match: Black pieces below, White AI pieces above." loading="lazy"></a><figcaption><strong>The opening board</strong>Heritage graphics, star pieces and a fresh challenge.</figcaption></figure>
+<figure><a href="assets/screenshots/02-legal-moves.png"><img src="assets/screenshots/02-legal-moves.webp" width="1141" height="808" alt="A selected Black star with its three legal destinations highlighted in gold." loading="lazy"></a><figcaption><strong>Choose your move</strong>Select a piece to reveal its legal destinations.</figcaption></figure>
+<figure><a href="assets/screenshots/03-tactical-capture.png"><img src="assets/screenshots/03-tactical-capture.webp" width="1156" height="808" alt="A Black star in an advanced position with highlighted capture opportunities against White pieces." loading="lazy"></a><figcaption><strong>A tactical opportunity</strong>Advance, capture and protect your remaining stars.</figcaption></figure>
+<figure><a href="assets/screenshots/04-results.png"><img src="assets/screenshots/04-results.webp" width="1141" height="735" alt="The actual match result: the AI won after 25 moves." loading="lazy"></a><figcaption><strong>The actual result</strong>The AI wins this guest match after 25 moves.</figcaption></figure>
+<figure class="mobile-shot"><a href="assets/screenshots/05-mobile-layout.png"><img src="assets/screenshots/05-mobile-layout.webp" width="390" height="844" alt="Ludastra’s responsive mobile layout, showing the full board and guest controls at 390 by 844 pixels." loading="lazy"></a><figcaption><strong>A smaller screen</strong>The same game in its responsive mobile layout.</figcaption></figure>
+</div></section>
+<section class="history-section" id="history"><div class="wrap section history-grid"><div><p class="eyebrow">Created by Fernando de Oliveira</p><h2>From DOTS<br>to Ludastra.</h2></div><div><p>Ludastra evolved from DOTS, originally distributed as a desktop strategy game. Ludastra Online is the active edition; the original desktop edition has been retired from official distribution.</p><a href="history.html">Explore the development history</a><p>We’re welcoming our first players. Feedback on gameplay, difficulty and usability is welcome.</p></div></div></section>
+<section class="wrap section closing"><p class="eyebrow">Your stars. Your strategy.</p><h2>Make your next move.</h2><a class="button" href="https://foliveira18-ludastro.hf.space/">Play Ludastra</a><p class="small">Start as a guest. No installation required.</p></section>
+</main>
+<footer class="wrap footer"><a class="brand" href="#top">LUDASTRA</a><p>Every Star Matters.</p><div class="footer-links"><a href="https://github.com/foliveira18/Ludastra">Public documentation</a><a href="https://github.com/foliveira18/Ludastra/blob/main/COPYRIGHT.txt">Copyright</a><a href="https://github.com/foliveira18/Ludastra/blob/main/EULA.txt">Historical desktop EULA</a><a href="https://github.com/foliveira18/Ludastra/blob/main/THIRD-PARTY-NOTICES.txt">Historical third-party notices</a></div><p class="small">© 2026 Fernando de Oliveira. All rights reserved in the original game and proprietary materials. Third-party components retain their own licences.</p></footer>
+</body></html>
